@@ -1,0 +1,314 @@
+{
+  "assets/site.js": {
+    "mtime": 1794841189.8597283,
+    "seen": 1794841208.160993,
+    "ast_hash": "e37f2bb7cf3d0d69a1dc640933fdd991",
+    "semantic_hash": ""
+  },
+  "tools/build.py": {
+    "mtime": 1794841197.8213856,
+    "seen": 1794841208.160995,
+    "ast_hash": "03d15979791dd0619b5a000c81486bc7",
+    "semantic_hash": ""
+  },
+  "README.md": {
+    "mtime": 1794841197.8208275,
+    "seen": 1794841208.1609972,
+    "ast_hash": "c1aed530f89a40e129410ac0ddce4389",
+    "semantic_hash": ""
+  },
+  "_config.yml": {
+    "mtime": 1794493963.9441419,
+    "seen": 1794840300.684149,
+    "ast_hash": "99f0d294e9fcf4b7c3f5497a0d320574",
+    "semantic_hash": ""
+  },
+  "index.html": {
+    "mtime": 1794841197.856015,
+    "seen": 1794841208.1609979,
+    "ast_hash": "0bd7ce8b462889f656fd1832aa17b75e",
+    "semantic_hash": ""
+  },
+  "next-chapter/index.html": {
+    "mtime": 1794841197.8563507,
+    "seen": 1794841208.1609988,
+    "ast_hash": "08637beb0b9d6b53f401ee0811583396",
+    "semantic_hash": ""
+  },
+  "next-chapter/privacy/index.html": {
+    "mtime": 1794841197.8570306,
+    "seen": 1794841208.161,
+    "ast_hash": "8463d9831da2ad2e8a5b2b59e369cd5b",
+    "semantic_hash": ""
+  },
+  "pantry-stock/index.html": {
+    "mtime": 1794841197.858109,
+    "seen": 1794841208.161,
+    "ast_hash": "4d07c85fe3219006982e77a17cde6152",
+    "semantic_hash": ""
+  },
+  "pantry-stock/privacy/index.html": {
+    "mtime": 1794841197.8587136,
+    "seen": 1794841208.161,
+    "ast_hash": "b349158c597f6460f12041b0065560df",
+    "semantic_hash": ""
+  },
+  "privacy/index.html": {
+    "mtime": 1794841197.8588722,
+    "seen": 1794841208.161001,
+    "ast_hash": "48ec571122e2d5e3c3f6d1dfa8b196e2",
+    "semantic_hash": ""
+  },
+  "wetab/cobranca/index.html": {
+    "mtime": 1794841197.8840625,
+    "seen": 1794841208.161001,
+    "ast_hash": "da83fd476f81097ef7be2a86a3552b74",
+    "semantic_hash": ""
+  },
+  "wetab/convite/index.html": {
+    "mtime": 1794841197.884673,
+    "seen": 1794841208.161002,
+    "ast_hash": "206d665cc32ecf05b248a8f2c987d71a",
+    "semantic_hash": ""
+  },
+  "wetab/index.html": {
+    "mtime": 1794841197.8571959,
+    "seen": 1794841208.161002,
+    "ast_hash": "24ee6a60883f365285fc84529fbc23a6",
+    "semantic_hash": ""
+  },
+  "wetab/privacy/index.html": {
+    "mtime": 1794841197.8578298,
+    "seen": 1794841208.161002,
+    "ast_hash": "aa37777f265cde1eb38701e7c6f9449c",
+    "semantic_hash": ""
+  },
+  "assets/favicon.png": {
+    "mtime": 1791308889.6220117,
+    "seen": 1794840300.684153,
+    "ast_hash": "6b87d74bb404e05984912491bbb56ce7",
+    "semantic_hash": ""
+  },
+  "assets/logo-tile.jpg": {
+    "mtime": 1791308889.6223118,
+    "seen": 1794840300.684154,
+    "ast_hash": "83af4de705c7c44bd71f9801f2e3f4c1",
+    "semantic_hash": ""
+  },
+  "assets/next-chapter.png": {
+    "mtime": 1794840231.7012818,
+    "seen": 1794840300.684154,
+    "ast_hash": "6b2930f86e265619a752b17188790eeb",
+    "semantic_hash": ""
+  },
+  "assets/pantry-stock.png": {
+    "mtime": 1791308889.62373,
+    "seen": 1794840300.684155,
+    "ast_hash": "7bbeb250926d6c762994dc3cabe66998",
+    "semantic_hash": ""
+  },
+  "assets/wetab.png": {
+    "mtime": 1791308889.6241658,
+    "seen": 1794840300.684156,
+    "ast_hash": "d86a7c74997d5392f1f06e8c544c5feb",
+    "semantic_hash": ""
+  },
+  "assets/shots/next-chapter/banner-en.jpg": {
+    "mtime": 1794840604.2884424,
+    "seen": 1794840732.4204779,
+    "ast_hash": "4f0af6b8752500185c39106e96431e70",
+    "semantic_hash": ""
+  },
+  "assets/shots/next-chapter/banner-pt.jpg": {
+    "mtime": 1794840604.3447616,
+    "seen": 1794840732.4204779,
+    "ast_hash": "82064fcd8aa6ff31b1ada5f21992d5f8",
+    "semantic_hash": ""
+  },
+  "assets/shots/next-chapter/bookdetail2.jpg": {
+    "mtime": 1794840604.5128417,
+    "seen": 1794840732.420479,
+    "ast_hash": "958dc2db4e5db96f38985ae18c9f203b",
+    "semantic_hash": ""
+  },
+  "assets/shots/next-chapter/club.jpg": {
+    "mtime": 1794840604.4775746,
+    "seen": 1794840732.420479,
+    "ast_hash": "ba4b20a1242a6e089e6943f7e0d65808",
+    "semantic_hash": ""
+  },
+  "assets/shots/next-chapter/foryou.jpg": {
+    "mtime": 1794840604.439388,
+    "seen": 1794840732.42048,
+    "ast_hash": "e433f22d6bc94a45c81f44984a4f2b16",
+    "semantic_hash": ""
+  },
+  "assets/shots/next-chapter/library.jpg": {
+    "mtime": 1794840604.3872752,
+    "seen": 1794840732.42048,
+    "ast_hash": "394e7e39d15b08ffdf19b70f09955951",
+    "semantic_hash": ""
+  },
+  "assets/shots/next-chapter/profile.jpg": {
+    "mtime": 1794840604.5501993,
+    "seen": 1794840732.42048,
+    "ast_hash": "5afe3add6c32735e30b8ca157d05ac75",
+    "semantic_hash": ""
+  },
+  "assets/shots/pantry-stock/01-pantry-en.jpg": {
+    "mtime": 1794840604.5843556,
+    "seen": 1794840732.420481,
+    "ast_hash": "ed7f2c95759e696933a8dc5cbba45f2e",
+    "semantic_hash": ""
+  },
+  "assets/shots/pantry-stock/01-pantry-pt.jpg": {
+    "mtime": 1794840604.782766,
+    "seen": 1794840732.420481,
+    "ast_hash": "a50f9dd630abd09be98db50bb6328295",
+    "semantic_hash": ""
+  },
+  "assets/shots/pantry-stock/03-shopping-en.jpg": {
+    "mtime": 1794840604.6167748,
+    "seen": 1794840732.420481,
+    "ast_hash": "1a1425ecc85942eee4ba535396be6144",
+    "semantic_hash": ""
+  },
+  "assets/shots/pantry-stock/03-shopping-pt.jpg": {
+    "mtime": 1794840604.814851,
+    "seen": 1794840732.4204822,
+    "ast_hash": "dcacd7124f5e730517b6989072b8a44e",
+    "semantic_hash": ""
+  },
+  "assets/shots/pantry-stock/04-expiry-en.jpg": {
+    "mtime": 1794840604.6506288,
+    "seen": 1794840732.4204822,
+    "ast_hash": "4da0893f0000aa92210cbb901c8fc961",
+    "semantic_hash": ""
+  },
+  "assets/shots/pantry-stock/04-expiry-pt.jpg": {
+    "mtime": 1794840604.848641,
+    "seen": 1794840732.4204822,
+    "ast_hash": "3708d76fefc861f018fa1a287eb9f6f1",
+    "semantic_hash": ""
+  },
+  "assets/shots/pantry-stock/05-maintenance-en.jpg": {
+    "mtime": 1794840604.6834044,
+    "seen": 1794840732.420483,
+    "ast_hash": "7a550c2d107bb4affe77f9ddfb8a89df",
+    "semantic_hash": ""
+  },
+  "assets/shots/pantry-stock/05-maintenance-pt.jpg": {
+    "mtime": 1794840604.8807857,
+    "seen": 1794840732.420483,
+    "ast_hash": "b6b2d45d34baa7d5ca6d81efd50760b2",
+    "semantic_hash": ""
+  },
+  "assets/shots/pantry-stock/07-spending-en.jpg": {
+    "mtime": 1794840604.7171354,
+    "seen": 1794840732.420484,
+    "ast_hash": "b58e5cd9f81ec46406a71145e7b4e853",
+    "semantic_hash": ""
+  },
+  "assets/shots/pantry-stock/07-spending-pt.jpg": {
+    "mtime": 1794840604.914554,
+    "seen": 1794840732.420484,
+    "ast_hash": "a6c0f9c6a82b9e2a26073f2e67337af2",
+    "semantic_hash": ""
+  },
+  "assets/shots/pantry-stock/09-aisles-en.jpg": {
+    "mtime": 1794840604.7483802,
+    "seen": 1794840732.420484,
+    "ast_hash": "c9cc33c6ff81588a9340ba2b75190c44",
+    "semantic_hash": ""
+  },
+  "assets/shots/pantry-stock/09-aisles-pt.jpg": {
+    "mtime": 1794840604.9459682,
+    "seen": 1794840732.420485,
+    "ast_hash": "ab5fb618c39d352a2392e2df5e8dd388",
+    "semantic_hash": ""
+  },
+  "assets/shots/wetab/01-inicio-en.jpg": {
+    "mtime": 1794840604.052073,
+    "seen": 1794840732.420485,
+    "ast_hash": "6e2f45f7c2ce0b2a854aa57eb70d19e5",
+    "semantic_hash": ""
+  },
+  "assets/shots/wetab/01-inicio-pt.jpg": {
+    "mtime": 1794840603.6964235,
+    "seen": 1794840732.420485,
+    "ast_hash": "d0f410d4615e7a1572c48c74526c905b",
+    "semantic_hash": ""
+  },
+  "assets/shots/wetab/03-itens-en.jpg": {
+    "mtime": 1794840604.087924,
+    "seen": 1794840732.420486,
+    "ast_hash": "5f2eaee485d54ff8af310a124bdb9578",
+    "semantic_hash": ""
+  },
+  "assets/shots/wetab/03-itens-pt.jpg": {
+    "mtime": 1794840603.7300975,
+    "seen": 1794840732.420486,
+    "ast_hash": "2c9fc6a62be791d60b61b20977dc56a3",
+    "semantic_hash": ""
+  },
+  "assets/shots/wetab/04-quem-consumiu-en.jpg": {
+    "mtime": 1794840604.126738,
+    "seen": 1794840732.420486,
+    "ast_hash": "fd639f1000f4aefad44bac295f1751f7",
+    "semantic_hash": ""
+  },
+  "assets/shots/wetab/04-quem-consumiu-pt.jpg": {
+    "mtime": 1794840603.766758,
+    "seen": 1794840732.420489,
+    "ast_hash": "95910d150161dd639efb476c5d3d366c",
+    "semantic_hash": ""
+  },
+  "assets/shots/wetab/06-cobranca-criada-en.jpg": {
+    "mtime": 1794840604.164377,
+    "seen": 1794840732.420489,
+    "ast_hash": "624af5fea1006920b4ea7fe8b5545acb",
+    "semantic_hash": ""
+  },
+  "assets/shots/wetab/06-cobranca-criada-pt.jpg": {
+    "mtime": 1794840603.8117979,
+    "seen": 1794840732.420489,
+    "ast_hash": "14461d5a356befd87abe54474182adfc",
+    "semantic_hash": ""
+  },
+  "assets/shots/wetab/09-acertar-contas-en.jpg": {
+    "mtime": 1794840604.1978934,
+    "seen": 1794840732.42049,
+    "ast_hash": "7e1dc4bbc6f8d5b20d0b4b39c3548cce",
+    "semantic_hash": ""
+  },
+  "assets/shots/wetab/09-acertar-contas-pt.jpg": {
+    "mtime": 1794840603.842988,
+    "seen": 1794840732.42049,
+    "ast_hash": "96262c2c9b2dd3c0aa81a9364045a6ab",
+    "semantic_hash": ""
+  },
+  "assets/shots/wetab/10-busca-en.jpg": {
+    "mtime": 1794840604.2304196,
+    "seen": 1794840732.420491,
+    "ast_hash": "9f5b4e4403436c5c238067dec2bf4533",
+    "semantic_hash": ""
+  },
+  "assets/shots/wetab/10-busca-pt.jpg": {
+    "mtime": 1794840603.873879,
+    "seen": 1794840732.420491,
+    "ast_hash": "bbd7827ba75e08443b63869ebad3d193",
+    "semantic_hash": ""
+  },
+  "assets/shots/wetab/banner-en.jpg": {
+    "mtime": 1794840604.0138566,
+    "seen": 1794840732.420491,
+    "ast_hash": "541a10750b75093ed95e4b11a8b4ea5e",
+    "semantic_hash": ""
+  },
+  "assets/shots/wetab/banner-pt.jpg": {
+    "mtime": 1794840603.66105,
+    "seen": 1794840732.420492,
+    "ast_hash": "4f45d5efdefdd959cae0537d64a9847d",
+    "semantic_hash": ""
+  }
+}
