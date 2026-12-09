@@ -19,6 +19,7 @@ APPS = [
     ("next-chapter", "Next Chapter", "next-chapter.png", "theme-nextchapter"),
     ("wetab", "WeTab", "wetab.png", "theme-wetab"),
     ("pantry-stock", "Pantry Stock", "pantry-stock.png", "theme-pantry"),
+    ("canhotos", "Canhotos", "canhotos.png", "theme-canhotos"),
 ]
 
 def head(r, title, desc, cls=""):
@@ -142,6 +143,17 @@ SHOW = {
             ("09-aisles", ("Aisle order", "Ordem dos corredores")),
         ]],
     ),
+    # Canhotos is only in Portuguese, so both languages show the same screens.
+    "canhotos": dict(
+        banner=None,
+        style="frame",
+        shots=[(n, n, c) for n, c in [
+            ("01-lista", ("Every delivery, by day", "Todas as entregas, por dia")),
+            ("02-detalhe", ("The signed receipt and its invoice", "O canhoto assinado e a nota")),
+            ("03-busca", ("Find any invoice (admins)", "Ache qualquer nota (administradores)")),
+            ("04-novo", ("Scan the invoice, snap the receipt", "Leia a nota, fotografe o canhoto")),
+        ]],
+    ),
 }
 
 def shot_src(r, slug, name):
@@ -169,6 +181,7 @@ HOME_BLURB = {
     "next-chapter": ("Your reading quest log: track books, set yearly goals and run book clubs with friends.", "Seu diário de leitura: acompanhe livros, defina metas anuais e organize clubes do livro com amigos."),
     "wetab": ("Scan the receipt, tap who had what, and charge everyone their share with Pix.", "Leia o recibo, marque quem consumiu o quê e cobre a parte de cada um com Pix."),
     "pantry-stock": ("Keep track of what's at home with − and +, and get a shopping list when things run low.", "Controle o que tem em casa com − e +, e ganhe uma lista de compras quando algo estiver acabando."),
+    "canhotos": ("For freight companies: drivers photograph each signed delivery receipt and the office finds it by invoice number.", "Para transportadoras: o motorista fotografa cada canhoto assinado e o escritório encontra pelo número da nota."),
 }
 APP_ROWS = "\n".join(
     f'''      <article class="app-row {cls}">
@@ -182,7 +195,7 @@ APP_ROWS = "\n".join(
       </article>''' for slug, name, icon, cls in APPS)
 
 # ---------------------------------------------------------------- home
-home = head("", "LumaRay Software", "LumaRay Software LLC is an independent studio making focused, private iPhone apps: Next Chapter, WeTab and Pantry Stock.", "home")
+home = head("", "LumaRay Software", "LumaRay Software LLC is an independent studio making focused, private iPhone apps: Next Chapter, WeTab, Pantry Stock and Canhotos.", "home")
 home += header("", "home")
 home += f'''<section class="hero-ocean">
   <img class="logo" src="assets/logo-tile.jpg" alt="LumaRay Software logo">
@@ -205,14 +218,14 @@ home += f'''<section class="hero-ocean">
     <h2 class="section-title">{L("An independent iOS studio", "Um estúdio independente de iOS")}</h2>
     <p class="lead" data-lang-block="en">LumaRay Software LLC designs and builds native iPhone apps in Swift and SwiftUI. We pick small, everyday problems (what to read next, who owes what after dinner, what's running out at home) and solve each one with a simple, polished app.</p>
     <p class="lead" data-lang-block="pt" lang="pt-BR">A LumaRay Software LLC projeta e desenvolve apps nativos para iPhone em Swift e SwiftUI. Escolhemos problemas pequenos do dia a dia (o que ler em seguida, quem deve quanto depois do jantar, o que está acabando em casa) e resolvemos cada um com um app simples e bem acabado.</p>
-    <p class="lead" data-lang-block="en">Like a whale that surfaces only when it needs to, our apps stay out of your way: no accounts to create, no servers collecting your life, just tools that work.</p>
-    <p class="lead" data-lang-block="pt" lang="pt-BR">Como a baleia que só sobe à superfície quando precisa, nossos apps não ficam no seu caminho: sem cadastro obrigatório, sem servidores coletando a sua vida, só ferramentas que funcionam.</p>
+    <p class="lead" data-lang-block="en">Like a whale that surfaces only when it needs to, our personal apps stay out of your way: no accounts to create, no servers collecting your life, just tools that work.</p>
+    <p class="lead" data-lang-block="pt" lang="pt-BR">Como a baleia que só sobe à superfície quando precisa, nossos apps pessoais não ficam no seu caminho: sem cadastro obrigatório, sem servidores coletando a sua vida, só ferramentas que funcionam.</p>
   </section>
 
   <section>
     <p class="section-label">{L("How we work", "Como trabalhamos")}</p>
     <div class="grid four">
-      <div class="card"><span class="num">01</span><h3>{L("Your data, your iCloud", "Seus dados, seu iCloud")}</h3><p>{L("We don't run servers that store your data. It lives on your device and in your own private iCloud.", "Não mantemos servidores com os seus dados. Eles ficam no seu aparelho e no seu iCloud privado.")}</p></div>
+      <div class="card"><span class="num">01</span><h3>{L("Your data, your iCloud", "Seus dados, seu iCloud")}</h3><p>{L("Our personal apps keep your data on your device and in your own private iCloud. Canhotos, made for companies, keeps the team's records in a private cloud in Brazil.", "Nossos apps pessoais guardam seus dados no seu aparelho e no seu iCloud privado. O Canhotos, feito para empresas, guarda os registros da equipe numa nuvem privada no Brasil.")}</p></div>
       <div class="card"><span class="num">02</span><h3>{L("Native and light", "Nativos e leves")}</h3><p>{L("Built with Apple's own frameworks, with as few third-party SDKs as possible.", "Feitos com os frameworks da própria Apple, com o mínimo possível de SDKs de terceiros.")}</p></div>
       <div class="card"><span class="num">03</span><h3>{L("Honest privacy", "Privacidade honesta")}</h3><p>{L("Plain-language policies for every app, and a way to delete your data.", "Políticas em linguagem simples para cada app, e um jeito de apagar seus dados.")}</p></div>
       <div class="card"><span class="num">04</span><h3>{L("Made for many languages", "Feitos em vários idiomas")}</h3><p>{L("Every app is built in English and Portuguese from day one, and most also speak Spanish, French, Italian, German and more.", "Todo app nasce em português e inglês, e a maioria também fala espanhol, francês, italiano, alemão e outros.")}</p></div>
@@ -260,12 +273,15 @@ ICONS = {
     "widget": '<rect x="4" y="4" width="7" height="7" rx="2"/><rect x="13" y="4" width="7" height="7" rx="2"/><rect x="4" y="13" width="16" height="7" rx="2"/>',
     "calendar": '<rect x="4" y="5" width="16" height="15" rx="2"/><path d="M4 10h16M8 3v4M16 3v4"/>',
     "mic": '<rect x="9" y="3" width="6" height="11" rx="3"/><path d="M6 11a6 6 0 0 0 12 0M12 17v4"/>',
+    "camera": '<path d="M4 8h3l1.5-2h7L17 8h3v11H4z"/><circle cx="12" cy="13.5" r="3.5"/>',
+    "shield": '<path d="M12 3l7 3v5c0 4.5-3 8-7 10-4-2-7-5.5-7-10V6z"/><path d="M9 12l2 2 4-4"/>',
     "coin": '<circle cx="12" cy="12" r="8"/><path d="M14.5 9.5c-.5-1-1.4-1.5-2.5-1.5-1.5 0-2.5.8-2.5 2s1 1.6 2.5 2 2.5.8 2.5 2-1 2-2.5 2c-1.1 0-2-.5-2.5-1.5M12 6.5V8M12 16v1.5"/>',
 }
 icons = {
     "next-chapter": ["barcode", "target", "people", "cloud", "lock", "star"],
     "wetab": ["receipt", "split", "percent", "send", "arrows", "search", "bell", "widget"],
     "pantry-stock": ["list", "plusminus", "bell", "cart", "widget", "tag", "calendar", "coin", "chart"],
+    "canhotos": ["barcode", "camera", "cloud", "people", "shield", "search"],
 }
 
 PRODUCTS = {
@@ -311,6 +327,19 @@ PRODUCTS = {
             (("Expiry dates and home care", "Validade e manutenção da casa"), ("An alert on the day something expires, and reminders to change the sheets, towels or sponge.", "Aviso no dia em que algo vence, e lembretes para trocar lençóis, toalhas ou esponja."), "Plus"),
             (("Prices and monthly spending", "Preços e gasto do mês"), ("Record what you paid, compare with last time and see the month's spending by category.", "Registre quanto pagou, compare com a última compra e veja o gasto do mês por categoria."), "Pro"),
             (("Summaries, forecast and sharing", "Resumos, previsão e compartilhamento"), ("Weekly and monthly consumption, run-out forecasts, and a shopping list shared with your household.", "Consumo semanal e mensal, previsão de quando vai acabar e lista de compras compartilhada com a casa."), "Pro"),
+        ],
+    ),
+    "canhotos": dict(
+        tag=("Delivery receipts, matched to their invoices.", "Canhotos de entrega ligados à nota fiscal."),
+        intro=("Canhotos is a work tool for freight companies. Drivers scan the invoice barcode (DANFE), photograph the signed receipt and note who received the goods; the office sees every delivery of the team and finds any of them by invoice number. Accounts are created by the company. The app is in Portuguese.",
+               "O Canhotos é uma ferramenta de trabalho para transportadoras. O motorista lê o código de barras da DANFE, fotografa o canhoto assinado e anota quem recebeu a mercadoria; o escritório vê todas as entregas da equipe e encontra qualquer uma pelo número da nota. As contas são criadas pela empresa."),
+        features=[
+            (("Read the invoice", "Leia a nota"), ("Scan the DANFE barcode or type the number printed on the receipt.", "Leia o código de barras da DANFE ou digite o número impresso no canhoto."), ""),
+            (("Photo of the signed receipt", "Foto do canhoto assinado"), ("Snap the receipt and the app suggests the invoice number from the photo, read on the iPhone.", "Fotografe o canhoto e o app sugere o número da nota a partir da foto, lida no próprio iPhone."), ""),
+            (("Works offline", "Funciona sem internet"), ("Receipts are saved on the phone and sent as soon as the connection is back.", "Os canhotos ficam no celular e são enviados assim que a conexão volta."), ""),
+            (("The whole team in one place", "A equipe toda num só lugar"), ("The office sees every delivery, grouped by day, with status: delivered, partial or refused.", "O escritório vê todas as entregas, separadas por dia, com a situação: entregue, parcial ou recusada."), ""),
+            (("Driver and admin profiles", "Perfis de motorista e administrador"), ("Drivers see only their own receipts; only admins search and delete. The rules are enforced by the server.", "Motoristas veem só os próprios canhotos; só administradores buscam e excluem. As regras valem no servidor."), ""),
+            (("Search and export", "Busca e exportação"), ("Find a receipt by invoice, recipient or driver, and export the list as a spreadsheet.", "Ache um canhoto pela nota, pelo recebedor ou pelo motorista, e exporte a lista em planilha."), ""),
         ],
     ),
 }
@@ -407,7 +436,8 @@ s += f'''<main class="page">
 for slug, name, icon, _ in APPS:
     sub = {"next-chapter": ("Reading log and book clubs", "Leitura e clubes do livro"),
            "wetab": ("Bill splitting", "Divisão de contas"),
-           "pantry-stock": ("Household supplies", "Estoque da casa")}[slug]
+           "pantry-stock": ("Household supplies", "Estoque da casa"),
+           "canhotos": ("Delivery receipts for freight companies", "Canhotos de entrega para transportadoras")}[slug]
     s += f'''    <li><a class="card" href="../{slug}/privacy/"><img src="../assets/{icon}" alt=""><div><strong>{name}</strong>{L(*sub)}</div></a></li>
 '''
 s += f'''  </ul>

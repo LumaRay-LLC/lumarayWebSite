@@ -388,6 +388,44 @@ footer.site-footer a { color: inherit; }
 .theme-pantry .subtabs a { border: 0; background: transparent; border-radius: 7px; padding: 8px 12px; font-family: var(--body); font-size: 13px; }
 .theme-pantry .subtabs a[aria-current="page"] { background: var(--surface); color: var(--ink); box-shadow: 0 1px 3px rgba(0, 0, 0, .12); }
 .theme-pantry .callout { border-left-color: #34C759; }
+/* ---------- Canhotos: the app's blue (AccentColor), iOS grouped style ---------- */
+.theme-canhotos {
+  --bg: #F2F2F7; --surface: #FFFFFF; --ink: #1C1C1E; --ink-soft: #6C6C70;
+  --line: #E5E5EA; --accent: #1761B0; --link: #1761B0;
+  --display: -apple-system, BlinkMacSystemFont, "SF Pro Display", "Inter", sans-serif;
+  --body: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Inter", "Segoe UI", sans-serif;
+  --radius: 14px; --shadow: none;
+  color-scheme: light;
+}
+@media (prefers-color-scheme: dark) {
+  :root.theme-canhotos:not([data-theme="light"]) {
+    --bg: #0B1220; --surface: #16203A; --ink: #EEF2F8; --ink-soft: #9AA6BC;
+    --line: #26324D; --accent: #66A3F5; --link: #66A3F5;
+    color-scheme: dark;
+  }
+}
+.theme-canhotos .site-header {
+  --hdr-bg: color-mix(in srgb, var(--bg) 82%, transparent);
+  --hdr-ink: var(--ink); --hdr-soft: var(--ink-soft); --hdr-line: var(--line);
+  --hdr-active: var(--accent); --hdr-chip: var(--accent); --hdr-chip-ink: #fff;
+  backdrop-filter: saturate(180%) blur(20px); -webkit-backdrop-filter: saturate(180%) blur(20px);
+}
+.theme-canhotos .product-hero {
+  background: linear-gradient(160deg, #2C80DE, #104A96);
+  border-radius: 22px; padding: 22px; color: #fff;
+}
+.theme-canhotos .product-hero h1 { color: #fff; font-size: 38px; font-weight: 800; }
+.theme-canhotos .product-hero p { color: rgba(255, 255, 255, .9); }
+.theme-canhotos h1, .theme-canhotos h2 { font-weight: 800; letter-spacing: -.01em; }
+.theme-canhotos .card, .theme-canhotos .summary { border: 0; border-radius: 14px; }
+.theme-canhotos .tone0 { background: #1761B0; }
+.theme-canhotos .tone1 { background: #34C759; }
+.theme-canhotos .tone2 { background: #FF9500; }
+.theme-canhotos .tone3 { background: #5856D6; }
+.theme-canhotos .tone4 { background: #FF3B30; }
+.theme-canhotos .tone5 { background: #30B0C7; }
+.theme-canhotos .callout { border-left-color: #1761B0; }
+
 .theme-nextchapter .features { grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 16px; }
 
 /* =====================================================================
